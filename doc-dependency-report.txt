@@ -1,0 +1,183 @@
+============================================================
+Document Dependency Report
+============================================================
+
+Scanned 56 .md files
+Found 39 files with inbound references
+
+--- Referenced files (inbound) ---
+  EVIDENCE_AUDIT.md
+    referenced by: KNOWLEDGE_INDEX.md, SYSTEMS_MAP.md, document-dependency-map.md, jiang-nuo-round1-coordination-pulse.md, observations-linxiao-round2.md, publish/SYSTEMS_MAP.md
+  INITIAL_STATE.md
+    referenced by: EVIDENCE_AUDIT.md, KNOWLEDGE_INDEX.md, QUALITY_PRACTICES.md, SYSTEMS_MAP.md, TOWN_MAP.md, document-dependency-map.md, observations-linxiao-round1.md, publish/SYSTEMS_MAP.md, publish/TOWN_MAP.md, zhao-xin-first-town-snapshot.md
+  INTERFACE_REGISTRY.md
+    referenced by: EVIDENCE_AUDIT.md, KNOWLEDGE_INDEX.md, RISK_REGISTER.md, SYSTEMS_MAP.md, TOWN_MAP.md, TOWN_PUTONGHUA_GUIDE.md, document-dependency-map.md, publish/RISK_REGISTER.md, publish/SYSTEMS_MAP.md, publish/TOWN_MAP.md, zhao-xin-first-town-snapshot.md
+  KNOWLEDGE_HEALTH_CHECK.md
+    referenced by: EVIDENCE_AUDIT.md, KNOWLEDGE_INDEX.md, SYSTEMS_MAP.md, document-dependency-map.md, jiang-nuo-round1-coordination-pulse.md, publish/SYSTEMS_MAP.md, zhao-xin-first-town-snapshot.md
+  KNOWLEDGE_INDEX.md
+    referenced by: EVIDENCE_AUDIT.md, SYSTEMS_MAP.md, cognitive-baseline.md, document-dependency-map.md, jiang-nuo-round1-coordination-pulse.md, publish/SYSTEMS_MAP.md, publish/cognitive-baseline.md, publish/risk-assessment.md, risk-assessment.md
+  LIANGQIAO_WORKLOG.md
+    referenced by: KNOWLEDGE_INDEX.md, SYSTEMS_MAP.md, document-dependency-map.md, publish/SYSTEMS_MAP.md
+  POLICY_MEDIATOR_NOTE.md
+    referenced by: EVIDENCE_AUDIT.md, KNOWLEDGE_INDEX.md, SYSTEMS_MAP.md, document-dependency-map.md, observations-linxiao-round2.md, publish/SYSTEMS_MAP.md, zhao-xin-first-town-snapshot.md
+  QUALITY_PRACTICES.md
+    referenced by: EVIDENCE_AUDIT.md, KNOWLEDGE_INDEX.md, SYSTEMS_MAP.md, document-dependency-map.md, jiang-nuo-round1-coordination-pulse.md, observations-linxiao-round2.md, publish/SYSTEMS_MAP.md, zhao-xin-first-town-snapshot.md
+  README.md
+    referenced by: EVIDENCE_AUDIT.md, KNOWLEDGE_INDEX.md, SYSTEMS_MAP.md, document-dependency-map.md, mo-ran-round1-observations.md, observations-linxiao-round1.md, publish/README.md, publish/SYSTEMS_MAP.md
+  RISK_REGISTER.md
+    referenced by: EVIDENCE_AUDIT.md, KNOWLEDGE_INDEX.md, LIANGQIAO_WORKLOG.md, SYSTEMS_MAP.md, TOWN_PUTONGHUA_GUIDE.md, cognitive-baseline.md, document-dependency-map.md, experiment-log.md, jiang-nuo-round1-coordination-pulse.md, mo-ran-round1-observations.md, observations-linxiao-round2.md, publish/RISK_REGISTER.md, publish/SYSTEMS_MAP.md, publish/cognitive-baseline.md, publish/experiment-log.md, zhao-xin-first-town-snapshot.md, zhao-xin-round2-observations.md
+  SESSION_ARCHIVE_SHENLI.md
+    referenced by: EVIDENCE_AUDIT.md, INTERFACE_REGISTRY.md, KNOWLEDGE_INDEX.md, RISK_REGISTER.md, SYSTEMS_MAP.md, document-dependency-map.md, observations-linxiao-round1.md, publish/INTERFACE_REGISTRY.md, publish/RISK_REGISTER.md, publish/SYSTEMS_MAP.md
+  SYSTEMS_MAP.md
+    referenced by: EVIDENCE_AUDIT.md, KNOWLEDGE_INDEX.md, RISK_REGISTER.md, TOWN_PUTONGHUA_GUIDE.md, cognitive-baseline.md, document-dependency-map.md, jiang-nuo-round1-coordination-pulse.md, mo-ran-round1-observations.md, observations-linxiao-round2.md, publish/RISK_REGISTER.md, publish/SYSTEMS_MAP.md, publish/cognitive-baseline.md, zhao-xin-first-town-snapshot.md, zhao-xin-round2-observations.md
+  TOWN_MAP.md
+    referenced by: EVIDENCE_AUDIT.md, KNOWLEDGE_INDEX.md, SYSTEMS_MAP.md, document-dependency-map.md, mo-ran-round1-observations.md, observations-linxiao-round1.md, observations-linxiao-round2.md, publish/SYSTEMS_MAP.md, zhao-xin-first-town-snapshot.md
+  TOWN_PUTONGHUA_GUIDE.md
+    referenced by: KNOWLEDGE_INDEX.md, zhao-xin-round2-observations.md
+  cognitive-baseline.md
+    referenced by: EVIDENCE_AUDIT.md, KNOWLEDGE_INDEX.md, RISK_REGISTER.md, SYSTEMS_MAP.md, document-dependency-map.md, observations-linxiao-round1.md, publish/RISK_REGISTER.md, publish/SYSTEMS_MAP.md, publish/cognitive-baseline.md
+  current-energy-snapshot.md
+    referenced by: EVIDENCE_AUDIT.md, KNOWLEDGE_INDEX.md, SYSTEMS_MAP.md, mo-ran-round1-observations.md, observations-yuqing-round2.md, publish/SYSTEMS_MAP.md
+  document-dependency-map.md
+    referenced by: KNOWLEDGE_INDEX.md, cognitive-baseline.md, jiang-nuo-round1-coordination-pulse.md, publish/cognitive-baseline.md
+  energy-trend-analysis.md
+    referenced by: SYSTEMS_MAP.md, jiang-nuo-round1-coordination-pulse.md, publish/SYSTEMS_MAP.md
+  experiment-kickoff.md
+    referenced by: EVIDENCE_AUDIT.md, KNOWLEDGE_INDEX.md, SYSTEMS_MAP.md, observations-linxiao-round2.md, publish/SYSTEMS_MAP.md
+  experiment-log.md
+    referenced by: EVIDENCE_AUDIT.md, KNOWLEDGE_INDEX.md, README.md, SYSTEMS_MAP.md, document-dependency-map.md, publish/README.md, publish/SYSTEMS_MAP.md, zhao-xin-first-town-snapshot.md
+  experiment-template.md
+    referenced by: EVIDENCE_AUDIT.md, KNOWLEDGE_INDEX.md, SYSTEMS_MAP.md, publish/SYSTEMS_MAP.md
+  failure-patterns-analysis.md
+    referenced by: KNOWLEDGE_INDEX.md, SYSTEMS_MAP.md, cognitive-baseline.md, document-dependency-map.md, mo-ran-round1-observations.md, publish/SYSTEMS_MAP.md, publish/cognitive-baseline.md
+  infrastructure-notes.md
+    referenced by: SYSTEMS_MAP.md, jiang-nuo-round1-coordination-pulse.md, publish/SYSTEMS_MAP.md
+  key-findings.md
+    referenced by: EVIDENCE_AUDIT.md, KNOWLEDGE_INDEX.md, README.md, SYSTEMS_MAP.md, document-dependency-map.md, observations-linxiao-round1.md, pattern-architecture.md, publish/README.md, publish/SYSTEMS_MAP.md, publish/pattern-architecture.md, zhao-xin-first-town-snapshot.md
+  mo-ran-round1-observations.md
+    referenced by: KNOWLEDGE_INDEX.md, zhao-xin-round2-observations.md
+  observations-linxiao-round1.md
+    referenced by: KNOWLEDGE_INDEX.md, SYSTEMS_MAP.md, document-dependency-map.md, observations-linxiao-round2.md, publish/SYSTEMS_MAP.md
+  observations-linxiao-round2.md
+    referenced by: KNOWLEDGE_INDEX.md, SYSTEMS_MAP.md, publish/SYSTEMS_MAP.md, zhao-xin-round2-observations.md
+  observations-yuqing-round1.md
+    referenced by: KNOWLEDGE_INDEX.md, SYSTEMS_MAP.md, publish/SYSTEMS_MAP.md
+  observations-yuqing-round2.md
+    referenced by: EVIDENCE_AUDIT.md, cognitive-baseline.md, publish/cognitive-baseline.md
+  pattern-architecture.md
+    referenced by: SYSTEMS_MAP.md, jiang-nuo-round1-coordination-pulse.md, publish/SYSTEMS_MAP.md
+  publish/README.md
+    referenced by: jiang-nuo-round1-coordination-pulse.md, mo-ran-round1-observations.md, song-ye-experiment-001.md
+  publish/experiment-log.md
+    referenced by: observations-linxiao-round1.md
+  publish/story.md
+    referenced by: cognitive-baseline.md, observations-linxiao-round1.md, observations-linxiao-round2.md, observations-yuqing-round1.md, observations-yuqing-round2.md, publish/cognitive-baseline.md
+  residents.md
+    referenced by: EVIDENCE_AUDIT.md, KNOWLEDGE_HEALTH_CHECK.md, KNOWLEDGE_INDEX.md, README.md, SYSTEMS_MAP.md, document-dependency-map.md, observations-linxiao-round1.md, observations-linxiao-round2.md, publish/README.md, publish/SYSTEMS_MAP.md, zhao-xin-first-town-snapshot.md, zhao-xin-round2-observations.md
+  risk-assessment.md
+    referenced by: SYSTEMS_MAP.md, publish/SYSTEMS_MAP.md
+  story.md
+    referenced by: SYSTEMS_MAP.md, cognitive-baseline.md, document-dependency-map.md, jiang-nuo-round1-coordination-pulse.md, observations-linxiao-round1.md, observations-linxiao-round2.md, observations-yuqing-round1.md, observations-yuqing-round2.md, publish/SYSTEMS_MAP.md, publish/cognitive-baseline.md, zhao-xin-round2-observations.md
+  town-overview.md
+    referenced by: SYSTEMS_MAP.md, jiang-nuo-round1-coordination-pulse.md, publish/SYSTEMS_MAP.md
+  zhao-xin-first-town-snapshot.md
+    referenced by: EVIDENCE_AUDIT.md, KNOWLEDGE_INDEX.md, SYSTEMS_MAP.md, document-dependency-map.md, publish/SYSTEMS_MAP.md, zhao-xin-round2-observations.md
+  zhao-xin-round2-observations.md
+    referenced by: EVIDENCE_AUDIT.md, KNOWLEDGE_INDEX.md, document-dependency-map.md
+
+--- Referencing files (outbound) ---
+  EVIDENCE_AUDIT.md
+    references: INITIAL_STATE.md, INTERFACE_REGISTRY.md, KNOWLEDGE_HEALTH_CHECK.md, KNOWLEDGE_INDEX.md, POLICY_MEDIATOR_NOTE.md, QUALITY_PRACTICES.md, README.md, RISK_REGISTER.md, SESSION_ARCHIVE_SHENLI.md, SYSTEMS_MAP.md, TOWN_MAP.md, cognitive-baseline.md, current-energy-snapshot.md, experiment-kickoff.md, experiment-log.md, experiment-template.md, key-findings.md, observations-yuqing-round2.md, residents.md, zhao-xin-first-town-snapshot.md, zhao-xin-round2-observations.md
+  INTERFACE_REGISTRY.md
+    references: SESSION_ARCHIVE_SHENLI.md
+  KNOWLEDGE_HEALTH_CHECK.md
+    references: residents.md
+  KNOWLEDGE_INDEX.md
+    references: EVIDENCE_AUDIT.md, INITIAL_STATE.md, INTERFACE_REGISTRY.md, KNOWLEDGE_HEALTH_CHECK.md, LIANGQIAO_WORKLOG.md, POLICY_MEDIATOR_NOTE.md, QUALITY_PRACTICES.md, README.md, RISK_REGISTER.md, SESSION_ARCHIVE_SHENLI.md, SYSTEMS_MAP.md, TOWN_MAP.md, TOWN_PUTONGHUA_GUIDE.md, cognitive-baseline.md, current-energy-snapshot.md, document-dependency-map.md, experiment-kickoff.md, experiment-log.md, experiment-template.md, failure-patterns-analysis.md, key-findings.md, mo-ran-round1-observations.md, observations-linxiao-round1.md, observations-linxiao-round2.md, observations-yuqing-round1.md, residents.md, zhao-xin-first-town-snapshot.md, zhao-xin-round2-observations.md
+  LIANGQIAO_WORKLOG.md
+    references: RISK_REGISTER.md
+  QUALITY_PRACTICES.md
+    references: INITIAL_STATE.md
+  README.md
+    references: experiment-log.md, key-findings.md, residents.md
+  RISK_REGISTER.md
+    references: INTERFACE_REGISTRY.md, SESSION_ARCHIVE_SHENLI.md, SYSTEMS_MAP.md, cognitive-baseline.md
+  SYSTEMS_MAP.md
+    references: EVIDENCE_AUDIT.md, INITIAL_STATE.md, INTERFACE_REGISTRY.md, KNOWLEDGE_HEALTH_CHECK.md, KNOWLEDGE_INDEX.md, LIANGQIAO_WORKLOG.md, POLICY_MEDIATOR_NOTE.md, QUALITY_PRACTICES.md, README.md, RISK_REGISTER.md, SESSION_ARCHIVE_SHENLI.md, TOWN_MAP.md, cognitive-baseline.md, current-energy-snapshot.md, energy-trend-analysis.md, experiment-kickoff.md, experiment-log.md, experiment-template.md, failure-patterns-analysis.md, infrastructure-notes.md, key-findings.md, observations-linxiao-round1.md, observations-linxiao-round2.md, observations-yuqing-round1.md, pattern-architecture.md, residents.md, risk-assessment.md, story.md, town-overview.md, zhao-xin-first-town-snapshot.md
+  TOWN_MAP.md
+    references: INITIAL_STATE.md, INTERFACE_REGISTRY.md
+  TOWN_PUTONGHUA_GUIDE.md
+    references: INTERFACE_REGISTRY.md, RISK_REGISTER.md, SYSTEMS_MAP.md
+  cognitive-baseline.md
+    references: KNOWLEDGE_INDEX.md, RISK_REGISTER.md, SYSTEMS_MAP.md, document-dependency-map.md, failure-patterns-analysis.md, observations-yuqing-round2.md, publish/story.md, story.md
+  document-dependency-map.md
+    references: EVIDENCE_AUDIT.md, INITIAL_STATE.md, INTERFACE_REGISTRY.md, KNOWLEDGE_HEALTH_CHECK.md, KNOWLEDGE_INDEX.md, LIANGQIAO_WORKLOG.md, POLICY_MEDIATOR_NOTE.md, QUALITY_PRACTICES.md, README.md, RISK_REGISTER.md, SESSION_ARCHIVE_SHENLI.md, SYSTEMS_MAP.md, TOWN_MAP.md, cognitive-baseline.md, experiment-log.md, failure-patterns-analysis.md, key-findings.md, observations-linxiao-round1.md, residents.md, story.md, zhao-xin-first-town-snapshot.md, zhao-xin-round2-observations.md
+  experiment-log.md
+    references: RISK_REGISTER.md
+  jiang-nuo-round1-coordination-pulse.md
+    references: EVIDENCE_AUDIT.md, KNOWLEDGE_HEALTH_CHECK.md, KNOWLEDGE_INDEX.md, QUALITY_PRACTICES.md, RISK_REGISTER.md, SYSTEMS_MAP.md, document-dependency-map.md, energy-trend-analysis.md, infrastructure-notes.md, pattern-architecture.md, publish/README.md, story.md, town-overview.md
+  mo-ran-round1-observations.md
+    references: README.md, RISK_REGISTER.md, SYSTEMS_MAP.md, TOWN_MAP.md, current-energy-snapshot.md, failure-patterns-analysis.md, publish/README.md
+  observations-linxiao-round1.md
+    references: INITIAL_STATE.md, README.md, SESSION_ARCHIVE_SHENLI.md, TOWN_MAP.md, cognitive-baseline.md, key-findings.md, publish/experiment-log.md, publish/story.md, residents.md, story.md
+  observations-linxiao-round2.md
+    references: EVIDENCE_AUDIT.md, POLICY_MEDIATOR_NOTE.md, QUALITY_PRACTICES.md, RISK_REGISTER.md, SYSTEMS_MAP.md, TOWN_MAP.md, experiment-kickoff.md, observations-linxiao-round1.md, publish/story.md, residents.md, story.md
+  observations-yuqing-round1.md
+    references: publish/story.md, story.md
+  observations-yuqing-round2.md
+    references: current-energy-snapshot.md, publish/story.md, story.md
+  pattern-architecture.md
+    references: key-findings.md
+  publish/INTERFACE_REGISTRY.md
+    references: SESSION_ARCHIVE_SHENLI.md
+  publish/README.md
+    references: README.md, experiment-log.md, key-findings.md, residents.md
+  publish/RISK_REGISTER.md
+    references: INTERFACE_REGISTRY.md, RISK_REGISTER.md, SESSION_ARCHIVE_SHENLI.md, SYSTEMS_MAP.md, cognitive-baseline.md
+  publish/SYSTEMS_MAP.md
+    references: EVIDENCE_AUDIT.md, INITIAL_STATE.md, INTERFACE_REGISTRY.md, KNOWLEDGE_HEALTH_CHECK.md, KNOWLEDGE_INDEX.md, LIANGQIAO_WORKLOG.md, POLICY_MEDIATOR_NOTE.md, QUALITY_PRACTICES.md, README.md, RISK_REGISTER.md, SESSION_ARCHIVE_SHENLI.md, SYSTEMS_MAP.md, TOWN_MAP.md, cognitive-baseline.md, current-energy-snapshot.md, energy-trend-analysis.md, experiment-kickoff.md, experiment-log.md, experiment-template.md, failure-patterns-analysis.md, infrastructure-notes.md, key-findings.md, observations-linxiao-round1.md, observations-linxiao-round2.md, observations-yuqing-round1.md, pattern-architecture.md, residents.md, risk-assessment.md, story.md, town-overview.md, zhao-xin-first-town-snapshot.md
+  publish/TOWN_MAP.md
+    references: INITIAL_STATE.md, INTERFACE_REGISTRY.md
+  publish/cognitive-baseline.md
+    references: KNOWLEDGE_INDEX.md, RISK_REGISTER.md, SYSTEMS_MAP.md, cognitive-baseline.md, document-dependency-map.md, failure-patterns-analysis.md, observations-yuqing-round2.md, publish/story.md, story.md
+  publish/experiment-log.md
+    references: RISK_REGISTER.md
+  publish/pattern-architecture.md
+    references: key-findings.md
+  publish/risk-assessment.md
+    references: KNOWLEDGE_INDEX.md
+  risk-assessment.md
+    references: KNOWLEDGE_INDEX.md
+  song-ye-experiment-001.md
+    references: publish/README.md
+  zhao-xin-first-town-snapshot.md
+    references: INITIAL_STATE.md, INTERFACE_REGISTRY.md, KNOWLEDGE_HEALTH_CHECK.md, POLICY_MEDIATOR_NOTE.md, QUALITY_PRACTICES.md, RISK_REGISTER.md, SYSTEMS_MAP.md, TOWN_MAP.md, experiment-log.md, key-findings.md, residents.md
+  zhao-xin-round2-observations.md
+    references: RISK_REGISTER.md, SYSTEMS_MAP.md, TOWN_PUTONGHUA_GUIDE.md, mo-ran-round1-observations.md, observations-linxiao-round2.md, residents.md, story.md, zhao-xin-first-town-snapshot.md
+
+--- Orphan files (no inbound, no outbound) ---
+  publish/current-energy-snapshot.md (1037 bytes)
+  publish/energy-trend-analysis.md (3228 bytes)
+  publish/experiment-kickoff.md (3137 bytes)
+  publish/failure-patterns-analysis.md (13790 bytes)
+  publish/infrastructure-notes.md (4021 bytes)
+  publish/key-findings.md (3423 bytes)
+  publish/residents.md (2581 bytes)
+  publish/town-overview.md (1720 bytes)
+
+--- Files with outbound but no inbound (leaf sources) ---
+  jiang-nuo-round1-coordination-pulse.md (3722 bytes) -> 13 reference(s)
+  publish/INTERFACE_REGISTRY.md (3405 bytes) -> 1 reference(s)
+  publish/RISK_REGISTER.md (3905 bytes) -> 5 reference(s)
+  publish/SYSTEMS_MAP.md (8889 bytes) -> 31 reference(s)
+  publish/TOWN_MAP.md (2376 bytes) -> 2 reference(s)
+  publish/cognitive-baseline.md (8688 bytes) -> 9 reference(s)
+  publish/pattern-architecture.md (6797 bytes) -> 1 reference(s)
+  publish/risk-assessment.md (4976 bytes) -> 1 reference(s)
+  song-ye-experiment-001.md (2298 bytes) -> 1 reference(s)
+
+--- Summary ---
+Total cross-references found: 249
+Files referencing others: 34/56
+Files referenced by others: 39/56
+Isolated (no refs either way): 8/56
